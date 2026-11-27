@@ -11,7 +11,7 @@ Mecanismos de memória existentes, como surgiram os primeiros mecanismos, tipos 
 - [Neural Turing Machines](https://arxiv.org/abs/1410.5401) — Graves et al., 2014
 
 ## Para aprofundar: memória em agentes com LLM
-- [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560) — Packer et al., 2023
+- [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560) — Packer et al., 2023. Preprint, sem revisão por pares.
 - [Generative Agents: Interactive Simulacra of Human Behavior](https://arxiv.org/abs/2304.03442) — Park et al., 2023
 - [Reflexion](https://arxiv.org/abs/2303.11366) — Shinn et al., 2023
 - [A Survey on the Memory Mechanism of Large Language Model based Agents](https://arxiv.org/abs/2404.13501) — Zhang et al., 2024
@@ -19,4 +19,4 @@ Mecanismos de memória existentes, como surgiram os primeiros mecanismos, tipos 
 ## Para aprofundar: memória em grafos
 - [Zep: A Temporal Knowledge Graph Architecture for Agent Memory](https://arxiv.org/abs/2501.13956) — 2025 ([código do Graphiti](https://github.com/getzep/graphiti))
 - [Mem0](https://arxiv.org/abs/2504.19413) — 2025 ([código](https://github.com/mem0ai/mem0))
-- [From Local to Global: A Graph RAG Approach](https://arxiv.org/abs/2404.16130) — Edge et al., 2024. GraphRAG da Microsoft ([código](https://github.com/microsoft/graphrag))
+- [From Local to Global: A Graph RAG Approach](https://arxiv.org/abs/2404.16130) — Edge et al., 2024. GraphRAG da Microsoft ([código](https://github.com/microsoft/graphrag)). Preprint, sem revisão por pares.

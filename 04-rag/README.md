@@ -35,6 +35,6 @@ Transformer encoder e embeddings de sentenças e a pipeline de RAG: chunking, re
 - [HyDE: Precise Zero-Shot Dense Retrieval without Relevance Labels](https://arxiv.org/abs/2212.10496) — Gao et al., 2022
 - [Self-RAG](https://arxiv.org/abs/2310.11511) — Asai et al., 2023
 - [Corrective RAG](https://arxiv.org/abs/2401.15884) — Yan et al., 2024
-- [From Local to Global: A Graph RAG Approach](https://arxiv.org/abs/2404.16130) — Edge et al., 2024. GraphRAG.
+- [From Local to Global: A Graph RAG Approach](https://arxiv.org/abs/2404.16130) — Edge et al., 2024. GraphRAG. Preprint, sem revisão por pares.
 - [Don't Do RAG: When Cache-Augmented Generation is All You Need](https://arxiv.org/abs/2412.15605) — Chan et al., 2024. CAG.
-- [Agentic Retrieval-Augmented Generation: A Survey](https://arxiv.org/abs/2501.09136) — Singh et al., 2025
+- [Agentic Retrieval-Augmented Generation: A Survey](https://arxiv.org/abs/2501.09136) — Singh et al., 2025. Preprint, sem revisão por pares.

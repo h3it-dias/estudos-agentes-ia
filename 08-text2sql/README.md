@@ -2,8 +2,6 @@
 
 Conversão de perguntas em linguagem natural para consultas SQL com LLMs: benchmarks, técnicas de prompting e agentes de SQL.
 
-**Apresentação:** _a adicionar_ — Victor
-
 ## Para começar
 - 📄 [Next-Generation Database Interfaces: A Survey of LLM-based Text-to-SQL](https://arxiv.org/abs/2406.08426) — Hong et al., 2024. Visão geral da área.
 - 📚 Documentação do [LangChain](https://docs.langchain.com), com tutorial de SQL agent.

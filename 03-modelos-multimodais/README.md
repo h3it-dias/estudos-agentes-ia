@@ -2,8 +2,6 @@
 
 O que é um modelo multimodal, compreensão vs. geração, CLIP e aprendizado contrastivo, LLaVA, Flamingo, Qwen-VL, SmolVLM e a arquitetura geral de um MLLM (encoder de modalidade, connector e LLM).
 
-**Apresentação:** _a adicionar_ — Fernanda, Danielle e Julia
-
 ## Para começar
 - 📝 [Vision Language Models Explained](https://huggingface.co/blog/vlms) — Hugging Face
 

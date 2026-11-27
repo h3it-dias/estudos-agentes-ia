@@ -8,6 +8,8 @@ Material de estudo do Grupo de Estudos de Agentes 2026/2 do CEIA/UFG. Cada pasta
 
 📚 **[Agents Course da Hugging Face](https://huggingface.co/learn/agents-course)** — curso gratuito sobre agentes. Serve de base para os tópicos 5 a 9.
 
+🎥 **[Agentic AI – Complete Course for Beginners](https://www.youtube.com/watch?v=Zy7EXDONlTY)** — curso em vídeo do freeCodeCamp, com cerca de 24 horas. Alternativa em vídeo para estudar os tópicos 5 a 9.
+
 ## Tópicos
 
 | # | Tópico | Conteúdo |

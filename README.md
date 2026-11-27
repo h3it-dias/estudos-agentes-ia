@@ -4,11 +4,11 @@ Material de estudo do Grupo de Estudos de Agentes 2026/2 do CEIA/UFG. Cada pasta
 
 ## Por onde começar
 
-📚 **[LLM Course da Hugging Face](https://huggingface.co/learn/llm-course/chapter1/1)** — curso gratuito que cobre LLMs, Transformers e tokenização. Serve de base para os tópicos 1 e 2.
+**[LLM Course da Hugging Face](https://huggingface.co/learn/llm-course/chapter1/1)** — curso gratuito que cobre LLMs, Transformers e tokenização. Serve de base para os tópicos 1 e 2.
 
-📚 **[Agents Course da Hugging Face](https://huggingface.co/learn/agents-course)** — curso gratuito sobre agentes. Serve de base para os tópicos 5 a 9.
+**[Agents Course da Hugging Face](https://huggingface.co/learn/agents-course)** — curso gratuito sobre agentes. Serve de base para os tópicos 5 a 9.
 
-🎥 **[Agentic AI – Complete Course for Beginners](https://www.youtube.com/watch?v=Zy7EXDONlTY)** — curso em vídeo do freeCodeCamp, com cerca de 24 horas. Alternativa em vídeo para estudar os tópicos 5 a 9.
+**[Agentic AI – Complete Course for Beginners](https://www.youtube.com/watch?v=Zy7EXDONlTY)** — curso em vídeo do freeCodeCamp, com cerca de 24 horas. Alternativa em vídeo para estudar os tópicos 5 a 9.
 
 ## Tópicos
 
@@ -29,7 +29,3 @@ Material de estudo do Grupo de Estudos de Agentes 2026/2 do CEIA/UFG. Cada pasta
 | Pasta | Conteúdo |
 |-------|----------|
 | [Grupo de Estudos de NLP](extras-grupo-nlp/) | Duas apresentações introdutórias do grupo de NLP do CEIA, complementares aos tópicos 1 e 2 |
-
-## Legenda
-
-📝 blog · 🎥 vídeo · 📚 livro, curso ou documentação · 📄 artigo · 💻 código

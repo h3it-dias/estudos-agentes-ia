@@ -8,4 +8,4 @@ Apresentações do Grupo de Estudos de NLP 2026/2 do CEIA, um grupo paralelo ao 
 - **[Embeddings em NLP](Embeddings_em_NLP.pdf)** — Samuel Schencknecht Alves, Líbna Raffaely de Jesus Costa, Henrique Lagares Jamal e Igor Jesus da Silva. One-hot e bag of words, vetores densos e hipótese distribucional, produto escalar, cosine similarity e Word2Vec em detalhe (CBOW, skip-gram com amostragem negativa, árvore de Huffman e resultados do artigo original). Relaciona-se com o tópico 1.
 
 ## Para praticar
-- 📚 [Tiktokenizer](https://tiktokenizer.vercel.app) — visualizador de tokenização usado na apresentação Iniciante
+- [Tiktokenizer](https://tiktokenizer.vercel.app) — visualizador de tokenização usado na apresentação Iniciante

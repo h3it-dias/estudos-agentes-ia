@@ -2,8 +2,6 @@
 
 Mecanismos de memória existentes, como surgiram os primeiros mecanismos, tipos de memória (episódica, semântica, procedural) e memória semântica vs. memória em grafos.
 
-**Apresentação:** _a adicionar_ — Aurílio e César
-
 ## Para começar
 - 📚 [LLMs as Operating Systems: Agent Memory](https://www.deeplearning.ai/short-courses/llms-as-operating-systems-agent-memory/) — curso curto da DeepLearning.AI
 - 📄 [Cognitive Architectures for Language Agents (CoALA)](https://arxiv.org/abs/2309.02427) — Sumers et al., 2023. Classifica os tipos de memória de um agente.

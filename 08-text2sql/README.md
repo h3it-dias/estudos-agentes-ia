@@ -4,7 +4,7 @@ Conversão de perguntas em linguagem natural para consultas SQL com LLMs: benchm
 
 ## Para começar
 - [Next-Generation Database Interfaces: A Survey of LLM-based Text-to-SQL](https://arxiv.org/abs/2406.08426) — Hong et al., 2024. Visão geral da área.
-- Documentação do [LangChain](https://docs.langchain.com), com tutorial de SQL agent.
+- [Build a SQL agent](https://docs.langchain.com/oss/python/langchain/sql-agent) — tutorial do LangChain
 
 ## Para aprofundar
 - [Spider](https://arxiv.org/abs/1809.08887) — Yu et al., 2018 ([site do benchmark](https://yale-lily.github.io/spider))

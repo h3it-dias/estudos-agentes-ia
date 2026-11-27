@@ -3,8 +3,8 @@
 O que são tools, como funciona o processo de tool calling em modelos autoregressivos, como isso surgiu e o padrão ReAct (raciocínio + ação).
 
 ## Para começar
-- 📚 [Tool use](https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview) — documentação da Anthropic
-- 📚 [Function calling](https://platform.openai.com/docs/guides/function-calling) — documentação da OpenAI
+- 📚 [Tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) — documentação da Anthropic
+- 📚 [Function calling](https://developers.openai.com/api/docs/guides/function-calling) — documentação da OpenAI
 
 ## Para aprofundar
 - 📄 [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903) — Wei et al., 2022. Antecede o ReAct.

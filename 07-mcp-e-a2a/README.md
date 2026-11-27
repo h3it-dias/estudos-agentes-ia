@@ -7,8 +7,8 @@ Protocolos de interoperabilidade para agentes: o Model Context Protocol (MCP), q
 ## Para começar
 - 📝 [Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol) — anúncio da Anthropic, 2024
 - 📝 [A2A: A New Era of Agent Interoperability](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/) — anúncio do Google, 2025
-- 📚 [MCP: Build Rich-Context AI Apps with Anthropic](https://www.deeplearning.ai/short-courses/mcp-build-rich-context-ai-apps-with-anthropic/) — curso curto da DeepLearning.AI
-- 📚 [A2A: The Agent2Agent Protocol](https://www.deeplearning.ai/short-courses/a2a-the-agent2agent-protocol/) — curso curto da DeepLearning.AI
+- 📚 [MCP: Build Rich-Context AI Apps with Anthropic](https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic) — curso curto da DeepLearning.AI
+- 📚 [A2A: The Agent2Agent Protocol](https://www.deeplearning.ai/courses/a2a-the-agent2agent-protocol) — curso curto da DeepLearning.AI
 - 📚 [MCP Course](https://huggingface.co/learn/mcp-course) — Hugging Face
 
 ## Para aprofundar

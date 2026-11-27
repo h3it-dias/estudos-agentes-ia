@@ -14,8 +14,8 @@ Transformer encoder e embeddings de sentenças e a pipeline de RAG: chunking, re
 ## Para começar
 - 🎥 [Learn RAG From Scratch](https://www.youtube.com/watch?v=sVcwVQRHIc8) — curso em vídeo do freeCodeCamp com um engenheiro da LangChain ([código: rag-from-scratch](https://github.com/langchain-ai/rag-from-scratch))
 - 📝 [The Illustrated BERT](https://jalammar.github.io/illustrated-bert/) — Jay Alammar. Como funciona um encoder.
-- 📝 [Introducing Contextual Retrieval](https://www.anthropic.com/news/contextual-retrieval) — Anthropic. Visão prática de como melhorar a busca num RAG.
-- 📚 Documentação do [LangChain](https://docs.langchain.com) e do [LlamaIndex](https://docs.llamaindex.ai), com tutoriais de RAG básico e agêntico.
+- 📝 [Introducing Contextual Retrieval](https://www.anthropic.com/research/contextual-retrieval) — Anthropic. Visão prática de como melhorar a busca num RAG.
+- 📚 Documentação do [LangChain](https://docs.langchain.com) e do [LlamaIndex](https://developers.llamaindex.ai/python/framework/), com tutoriais de RAG básico e agêntico.
 
 ## Ferramentas usadas na apresentação do Thiago
 - 📚 [PyMuPDF](https://pymupdf.readthedocs.io) — extração de texto de PDFs

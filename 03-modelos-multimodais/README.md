@@ -12,7 +12,7 @@ O que é um modelo multimodal, compreensão vs. geração, CLIP e aprendizado co
 - 📄 [Visual Instruction Tuning (LLaVA)](https://arxiv.org/abs/2304.08485) — Liu et al., 2023
 - 📄 [Qwen-VL](https://arxiv.org/abs/2308.12966) — Bai et al., 2023
 - 📄 [A Survey on Multimodal Large Language Models](https://arxiv.org/abs/2306.13549) — Yin et al.
-- 📄 [Unified Multimodal Understanding and Generation Models](https://arxiv.org/abs/2505.02567) — Zhang et al., 2025
+- 📄 [Unified Multimodal Understanding and Generation Models](https://arxiv.org/abs/2505.02567) — Zhao et al., 2025
 
 ## Para aprofundar (VLAs)
 - 📄 [RT-2: Vision-Language-Action Models](https://arxiv.org/abs/2307.15818) — Google DeepMind, 2023

@@ -17,6 +17,6 @@ Mecanismos de memória existentes, como surgiram os primeiros mecanismos, tipos 
 - [A Survey on the Memory Mechanism of Large Language Model based Agents](https://arxiv.org/abs/2404.13501) — Zhang et al., 2024
 
 ## Para aprofundar: memória em grafos
-- [Zep: A Temporal Knowledge Graph Architecture for Agent Memory](https://arxiv.org/abs/2501.13956) — 2025 ([código do Graphiti](https://github.com/getzep/graphiti)). Disponível apenas no arXiv.
-- [Mem0](https://arxiv.org/abs/2504.19413) — 2025 ([código](https://github.com/mem0ai/mem0))
+- [Zep: A Temporal Knowledge Graph Architecture for Agent Memory](https://arxiv.org/abs/2501.13956) — Rasmussen et al., 2025 ([código do Graphiti](https://github.com/getzep/graphiti)). Disponível apenas no arXiv.
+- [Mem0](https://arxiv.org/abs/2504.19413) — Chhikara et al., 2025 ([código](https://github.com/mem0ai/mem0))
 - [From Local to Global: A Graph RAG Approach](https://arxiv.org/abs/2404.16130) — Edge et al., 2024. GraphRAG da Microsoft ([código](https://github.com/microsoft/graphrag)). Disponível apenas no arXiv.

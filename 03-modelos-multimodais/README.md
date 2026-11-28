@@ -11,7 +11,7 @@ O que é um modelo multimodal, compreensão vs. geração, CLIP e aprendizado co
 - [Flamingo: a Visual Language Model for Few-Shot Learning](https://arxiv.org/abs/2204.14198) — Alayrac et al., 2022
 - [Visual Instruction Tuning (LLaVA)](https://arxiv.org/abs/2304.08485) — Liu et al., 2023
 - [Qwen-VL](https://arxiv.org/abs/2308.12966) — Bai et al., 2023. Disponível apenas no arXiv.
-- [A Survey on Multimodal Large Language Models](https://arxiv.org/abs/2306.13549) — Yin et al.
+- [A Survey on Multimodal Large Language Models](https://arxiv.org/abs/2306.13549) — Yin et al., 2023
 - [Unified Multimodal Understanding and Generation Models](https://arxiv.org/abs/2505.02567) — Zhao et al., 2025. Disponível apenas no arXiv.
 
 ## Para aprofundar (VLAs)

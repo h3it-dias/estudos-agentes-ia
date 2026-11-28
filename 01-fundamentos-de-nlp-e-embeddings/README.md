@@ -4,7 +4,7 @@ Language modeling, n-grams e seus limites, perceptron e MLP, formas de represent
 
 **Apresentação:** [Introdução ao NLP](Introducao_ao_NLP.pdf) — Gustavo Luiz Bueno Pereira, Artur Matos Andrade e Thiago Pedroso de Jesus
 
-> **Começando do zero?** Veja também as apresentações [Introdução ao NLP (Iniciante)](../extras-grupo-nlp/) e [Embeddings em NLP](../extras-grupo-nlp/), do Grupo de Estudos de NLP.
+> **Começando do zero?** Veja também as apresentações [Introdução ao NLP (Iniciante)](../extras-grupo-nlp/Introducao_ao_NLP_Iniciante.pdf) e [Embeddings em NLP](../extras-grupo-nlp/Embeddings_em_NLP.pdf), do Grupo de Estudos de NLP.
 
 ## Para começar
 - [The Illustrated Word2vec](https://jalammar.github.io/illustrated-word2vec/) — Jay Alammar. Explicação visual de como embeddings são aprendidos.

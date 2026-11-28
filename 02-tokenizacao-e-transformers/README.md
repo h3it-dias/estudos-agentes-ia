@@ -4,7 +4,7 @@ Tokenização por palavras, caracteres e subpalavras (BPE), arquitetura Transfor
 
 **Apresentação:** [Geração de Texto Autoregressiva](Geracao_de_Texto_Autoregressiva.pdf) — Gustavo Luiz Bueno Pereira, Artur Matos Andrade e Thiago Pedroso de Jesus
 
-> **Começando do zero?** A apresentação [Introdução ao NLP (Iniciante)](../extras-grupo-nlp/), do Grupo de Estudos de NLP, explica o BPE passo a passo.
+> **Começando do zero?** A apresentação [Introdução ao NLP (Iniciante)](../extras-grupo-nlp/Introducao_ao_NLP_Iniciante.pdf), do Grupo de Estudos de NLP, explica o BPE passo a passo.
 
 ## Para começar
 - [Let's build the GPT Tokenizer](https://www.youtube.com/watch?v=zduSFxRajkE) — Andrej Karpathy. Implementa BPE do zero.

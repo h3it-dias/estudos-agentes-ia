@@ -17,8 +17,6 @@ O que caracteriza um agente de IA, quando e como a área surgiu (da definição 
 - [Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html) — Sutton & Barto. Livro de referência em aprendizado por reforço, citado na apresentação.
 - [A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432) — Wang et al., 2023
 - [The Rise and Potential of Large Language Model Based Agents: A Survey](https://arxiv.org/abs/2309.07864) — Xi et al., 2023
-- [Large Language Model Agent: A Survey on Methodology, Applications and Challenges](https://arxiv.org/abs/2503.21460) — Luo et al., 2025. Visão geral atualizada: construção do agente, multiagentes, avaliação e segurança.
-- [Advances and Challenges in Foundation Agents](https://arxiv.org/abs/2504.01990) — Liu et al., 2025. Agente como sistema modular: memória, planejamento, ação e modelo de mundo.
 - [The Landscape of Agentic Reinforcement Learning for LLMs: A Survey](https://arxiv.org/abs/2509.02547) — Zhang et al., 2025. Modelos de raciocínio, agentes de código e de GUI treinados com RL.
 
 ## Para aprofundar: avaliação de agentes

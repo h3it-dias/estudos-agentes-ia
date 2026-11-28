@@ -1,6 +1,6 @@
 # Estudos em Agentes de IA
 
-Material de estudo do Grupo de Estudos de Agentes 2026/2 do CEIA/UFG. Cada pasta reúne um tópico, com uma seleção de materiais para estudar e revisar e, quando houver, a apresentação feita no grupo.
+Material de estudo sobre agentes de IA, organizado por tópicos. Cada pasta reúne uma seleção de leituras para estudar e revisar, e algumas apresentações feitas no Grupo de Estudos de Agentes (2026/2).
 
 ## Por onde começar
 
@@ -28,4 +28,4 @@ Material de estudo do Grupo de Estudos de Agentes 2026/2 do CEIA/UFG. Cada pasta
 
 | Pasta | Conteúdo |
 |-------|----------|
-| [Grupo de Estudos de NLP](extras-grupo-nlp/) | Duas apresentações introdutórias do grupo de NLP do CEIA, complementares aos tópicos 1 e 2 |
+| [Grupo de Estudos de NLP](extras-grupo-nlp/) | Duas apresentações introdutórias do Grupo de Estudos de NLP, complementares aos tópicos 1 e 2 |

@@ -1,6 +1,6 @@
 # Extras: Grupo de Estudos de NLP 2026/2
 
-Apresentações do Grupo de Estudos de NLP 2026/2 do CEIA, um grupo paralelo ao de Agentes. Cobrem os mesmos assuntos dos tópicos [1](../01-fundamentos-de-nlp-e-embeddings/) e [2](../02-tokenizacao-e-transformers/) num nível mais introdutório, com alguns pontos explicados em mais detalhe. São um bom ponto de partida para quem está chegando agora em NLP.
+Apresentações do Grupo de Estudos de NLP 2026/2, um grupo paralelo ao de Agentes. Cobrem os mesmos assuntos dos tópicos [1](../01-fundamentos-de-nlp-e-embeddings/) e [2](../02-tokenizacao-e-transformers/) num nível mais introdutório, com alguns pontos explicados em mais detalhe. São um bom ponto de partida para quem está chegando agora em NLP.
 
 ## Apresentações
 

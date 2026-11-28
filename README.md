@@ -1,6 +1,6 @@
 # Estudos em Agentes de IA
 
-Material de estudo do Grupo de Estudos de Agentes 2026/2 do CEIA/UFG. Cada pasta reúne um tópico, com a apresentação feita no grupo e uma seleção de materiais para estudar e revisar.
+Material de estudo do Grupo de Estudos de Agentes 2026/2 do CEIA/UFG. Cada pasta reúne um tópico, com uma seleção de materiais para estudar e revisar e, quando houver, a apresentação feita no grupo.
 
 ## Por onde começar
 

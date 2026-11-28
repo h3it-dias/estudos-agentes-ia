@@ -8,12 +8,11 @@ O que caracteriza um agente de IA, quando e como a área surgiu (da definição 
 
 ## Para começar
 - [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/) — Lilian Weng, 2023. Planejamento, memória e uso de ferramentas.
-- [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) — Anthropic, 2024. Workflows vs. agentes e padrões práticos.
+- [Building Effective Agents](https://www.anthropic.com/research/building-effective-agents) — Anthropic, 2024. Workflows vs. agentes e padrões práticos.
 - [Agents Course](https://huggingface.co/learn/agents-course) — Hugging Face
 
 ## Para aprofundar
 - [Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu) — Russell & Norvig. Capítulo 2, "Intelligent Agents": a definição clássica.
-- [Intelligent Agents: Theory and Practice](https://scholar.google.com/scholar?q=Intelligent+Agents+Theory+and+Practice+Wooldridge+Jennings) — Wooldridge & Jennings, 1995. Histórico pré-LLM.
 - [Reinforcement Learning: An Introduction](http://incompleteideas.net/book/the-book-2nd.html) — Sutton & Barto. Livro de referência em aprendizado por reforço, citado na apresentação.
 - [A Survey on Large Language Model based Autonomous Agents](https://arxiv.org/abs/2308.11432) — Wang et al., 2023
 - [The Rise and Potential of Large Language Model Based Agents: A Survey](https://arxiv.org/abs/2309.07864) — Xi et al., 2023

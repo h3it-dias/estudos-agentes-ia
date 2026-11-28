@@ -15,4 +15,4 @@ Protocolos de interoperabilidade para agentes: o Model Context Protocol (MCP), q
 - [Site e especificação do MCP](https://modelcontextprotocol.io)
 - [Site do A2A](https://a2a-protocol.org) e [repositório no GitHub](https://github.com/a2aproject/A2A)
 - [SDK Python do MCP](https://github.com/modelcontextprotocol/python-sdk) — usado no exemplo de servidor mínimo da apresentação
-- Artigos citados na comparação entre MCP e A2A: [arXiv 2505.03864](https://arxiv.org/abs/2505.03864) e [arXiv 2505.02279](https://arxiv.org/abs/2505.02279)
+- Artigos citados na comparação entre MCP e A2A: [arXiv 2505.03864](https://arxiv.org/abs/2505.03864) e [arXiv 2505.02279](https://arxiv.org/abs/2505.02279). Ambos disponíveis apenas no arXiv.

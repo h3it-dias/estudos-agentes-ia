@@ -24,17 +24,17 @@ Transformer encoder e embeddings de sentenças e a pipeline de RAG: chunking, re
 
 ## Para aprofundar: RAG básico
 - [BERT](https://arxiv.org/abs/1810.04805) — Devlin et al., 2018
-- [Text Embeddings by Weakly-Supervised Contrastive Pre-training (E5)](https://arxiv.org/abs/2212.03533) — Wang et al., 2022. Modelo de embeddings apresentado nos slides.
+- [Text Embeddings by Weakly-Supervised Contrastive Pre-training (E5)](https://arxiv.org/abs/2212.03533) — Wang et al., 2022. Modelo de embeddings apresentado nos slides. Disponível apenas no arXiv.
 - [Sentence-BERT](https://arxiv.org/abs/1908.10084) — Reimers & Gurevych, 2019. Embeddings de frases para busca semântica.
 - [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) — Lewis et al., 2020. Artigo original do RAG.
-- [Retrieval-Augmented Generation for Large Language Models: A Survey](https://arxiv.org/abs/2312.10997) — Gao et al., 2023
+- [Retrieval-Augmented Generation for Large Language Models: A Survey](https://arxiv.org/abs/2312.10997) — Gao et al., 2023. Disponível apenas no arXiv.
 
 ## Para ir além: RAG avançado
-- [Passage Re-ranking with BERT](https://arxiv.org/abs/1901.04085) — Nogueira & Cho, 2019. Rerankers com cross-encoder.
+- [Passage Re-ranking with BERT](https://arxiv.org/abs/1901.04085) — Nogueira & Cho, 2019. Rerankers com cross-encoder. Disponível apenas no arXiv.
 - [ColBERT](https://arxiv.org/abs/2004.12832) — Khattab & Zaharia, 2020. Late interaction.
 - [HyDE: Precise Zero-Shot Dense Retrieval without Relevance Labels](https://arxiv.org/abs/2212.10496) — Gao et al., 2022
 - [Self-RAG](https://arxiv.org/abs/2310.11511) — Asai et al., 2023
 - [Corrective RAG](https://arxiv.org/abs/2401.15884) — Yan et al., 2024
-- [From Local to Global: A Graph RAG Approach](https://arxiv.org/abs/2404.16130) — Edge et al., 2024. GraphRAG. Preprint, sem revisão por pares.
+- [From Local to Global: A Graph RAG Approach](https://arxiv.org/abs/2404.16130) — Edge et al., 2024. GraphRAG. Disponível apenas no arXiv.
 - [Don't Do RAG: When Cache-Augmented Generation is All You Need](https://arxiv.org/abs/2412.15605) — Chan et al., 2024. CAG.
-- [Agentic Retrieval-Augmented Generation: A Survey](https://arxiv.org/abs/2501.09136) — Singh et al., 2025. Preprint, sem revisão por pares.
+- [Agentic Retrieval-Augmented Generation: A Survey](https://arxiv.org/abs/2501.09136) — Singh et al., 2025. Disponível apenas no arXiv.
